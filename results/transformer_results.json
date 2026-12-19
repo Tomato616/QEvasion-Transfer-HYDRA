@@ -1,0 +1,46 @@
+{
+  "accuracy": 0.5942,
+  "macro_p": 0.4673,
+  "macro_r": 0.5335,
+  "macro_f1": 0.4875,
+  "vec_dim": 384,
+  "per_class": {
+    "Clear Reply": {
+      "precision": 0.2982,
+      "recall": 0.2152,
+      "f1": 0.25,
+      "support": 79
+    },
+    "Ambivalent": {
+      "precision": 0.7089,
+      "recall": 0.733,
+      "f1": 0.7208,
+      "support": 206
+    },
+    "Clear Non-Reply": {
+      "precision": 0.3947,
+      "recall": 0.6522,
+      "f1": 0.4918,
+      "support": 23
+    }
+  },
+  "confusion": [
+    [
+      17,
+      58,
+      4
+    ],
+    [
+      36,
+      151,
+      19
+    ],
+    [
+      4,
+      4,
+      15
+    ]
+  ],
+  "model_name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "max_seq_length": 128
+}

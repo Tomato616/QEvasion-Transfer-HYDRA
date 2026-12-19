@@ -1,0 +1,56 @@
+LOADING MODEL: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+C:\Users\yyyyh\AppData\Roaming\Python\Python39\site-packages\huggingface_hub\file_download.py:143: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\yyyyh\WorkBuddy\2026-11-11-19-27-26\experiment\model_cache\models--sentence-transformers--paraphrase-multilingual-MiniLM-L12-v2. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+ENCODING TRAIN...
+Batches:   0%|          | 0/54 [00:00<?, ?it/s]Batches:   2%|▏         | 1/54 [00:04<03:46,  4.28s/it]Batches:   4%|▎         | 2/54 [00:07<03:22,  3.90s/it]Batches:   6%|▌         | 3/54 [00:11<03:22,  3.96s/it]Batches:   7%|▋         | 4/54 [00:15<03:18,  3.98s/it]Batches:   9%|▉         | 5/54 [00:20<03:24,  4.18s/it]Batches:  11%|█         | 6/54 [00:24<03:15,  4.06s/it]Batches:  13%|█▎        | 7/54 [00:27<03:02,  3.89s/it]Batches:  15%|█▍        | 8/54 [00:31<02:54,  3.79s/it]Batches:  17%|█▋        | 9/54 [00:34<02:45,  3.67s/it]Batches:  19%|█▊        | 10/54 [00:38<02:45,  3.75s/it]Batches:  20%|██        | 11/54 [00:42<02:40,  3.72s/it]Batches:  22%|██▏       | 12/54 [00:46<02:36,  3.73s/it]Batches:  24%|██▍       | 13/54 [00:49<02:31,  3.69s/it]Batches:  26%|██▌       | 14/54 [00:53<02:23,  3.60s/it]Batches:  28%|██▊       | 15/54 [00:56<02:21,  3.63s/it]Batches:  30%|██▉       | 16/54 [01:00<02:19,  3.67s/it]Batches:  31%|███▏      | 17/54 [01:04<02:14,  3.63s/it]Batches:  33%|███▎      | 18/54 [01:08<02:13,  3.70s/it]Batches:  35%|███▌      | 19/54 [01:11<02:09,  3.69s/it]Batches:  37%|███▋      | 20/54 [01:15<02:04,  3.65s/it]Batches:  39%|███▉      | 21/54 [01:19<02:07,  3.85s/it]Batches:  41%|████      | 22/54 [01:23<02:02,  3.84s/it]Batches:  43%|████▎     | 23/54 [01:27<02:01,  3.94s/it]Batches:  44%|████▍     | 24/54 [01:31<01:55,  3.86s/it]Batches:  46%|████▋     | 25/54 [01:35<01:52,  3.87s/it]Batches:  48%|████▊     | 26/54 [01:39<01:49,  3.91s/it]Batches:  50%|█████     | 27/54 [01:42<01:44,  3.86s/it]Batches:  52%|█████▏    | 28/54 [01:46<01:39,  3.82s/it]Batches:  54%|█████▎    | 29/54 [01:49<01:31,  3.68s/it]Batches:  56%|█████▌    | 30/54 [01:53<01:24,  3.51s/it]Batches:  57%|█████▋    | 31/54 [01:56<01:19,  3.45s/it]Batches:  59%|█████▉    | 32/54 [01:59<01:14,  3.37s/it]Batches:  61%|██████    | 33/54 [02:02<01:09,  3.29s/it]Batches:  63%|██████▎   | 34/54 [02:05<01:05,  3.26s/it]Batches:  65%|██████▍   | 35/54 [02:08<01:01,  3.22s/it]Batches:  67%|██████▋   | 36/54 [02:12<00:57,  3.19s/it]Batches:  69%|██████▊   | 37/54 [02:15<00:54,  3.21s/it]Batches:  70%|███████   | 38/54 [02:18<00:50,  3.18s/it]Batches:  72%|███████▏  | 39/54 [02:21<00:47,  3.19s/it]Batches:  74%|███████▍  | 40/54 [02:25<00:46,  3.31s/it]Batches:  76%|███████▌  | 41/54 [02:28<00:41,  3.22s/it]Batches:  78%|███████▊  | 42/54 [02:31<00:36,  3.08s/it]Batches:  80%|███████▉  | 43/54 [02:33<00:31,  2.83s/it]Batches:  81%|████████▏ | 44/54 [02:35<00:26,  2.65s/it]Batches:  83%|████████▎ | 45/54 [02:37<00:21,  2.38s/it]Batches:  85%|████████▌ | 46/54 [02:38<00:16,  2.12s/it]Batches:  87%|████████▋ | 47/54 [02:40<00:13,  1.89s/it]Batches:  89%|████████▉ | 48/54 [02:41<00:10,  1.70s/it]Batches:  91%|█████████ | 49/54 [02:42<00:07,  1.50s/it]Batches:  93%|█████████▎| 50/54 [02:43<00:05,  1.34s/it]Batches:  94%|█████████▍| 51/54 [02:44<00:03,  1.22s/it]Batches:  96%|█████████▋| 52/54 [02:45<00:02,  1.10s/it]Batches:  98%|█████████▊| 53/54 [02:45<00:00,  1.03it/s]Batches: 100%|██████████| 54/54 [02:46<00:00,  1.19it/s]Batches: 100%|██████████| 54/54 [02:46<00:00,  3.08s/it]
+ENCODING TEST...
+Batches:   0%|          | 0/5 [00:00<?, ?it/s]Batches:  20%|██        | 1/5 [00:03<00:12,  3.14s/it]Batches:  40%|████      | 2/5 [00:06<00:09,  3.03s/it]Batches:  60%|██████    | 3/5 [00:09<00:06,  3.07s/it]Batches:  80%|████████  | 4/5 [00:12<00:03,  3.07s/it]Batches: 100%|██████████| 5/5 [00:14<00:00,  2.91s/it]Batches: 100%|██████████| 5/5 [00:14<00:00,  2.98s/it]
+{
+  "accuracy": 0.5942,
+  "macro_p": 0.4673,
+  "macro_r": 0.5335,
+  "macro_f1": 0.4875,
+  "vec_dim": 384,
+  "per_class": {
+    "Clear Reply": {
+      "precision": 0.2982,
+      "recall": 0.2152,
+      "f1": 0.25,
+      "support": 79
+    },
+    "Ambivalent": {
+      "precision": 0.7089,
+      "recall": 0.733,
+      "f1": 0.7208,
+      "support": 206
+    },
+    "Clear Non-Reply": {
+      "precision": 0.3947,
+      "recall": 0.6522,
+      "f1": 0.4918,
+      "support": 23
+    }
+  },
+  "confusion": [
+    [
+      17,
+      58,
+      4
+    ],
+    [
+      36,
+      151,
+      19
+    ],
+    [
+      4,
+      4,
+      15
+    ]
+  ],
+  "model_name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "max_seq_length": 128
+}

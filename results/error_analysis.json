@@ -1,0 +1,61 @@
+{
+  "confusion": [
+    [
+      10,
+      63,
+      6
+    ],
+    [
+      14,
+      185,
+      7
+    ],
+    [
+      0,
+      18,
+      5
+    ]
+  ],
+  "cases": [
+    {
+      "id": "11",
+      "question": "Shape of the multinational force",
+      "answer": "In terms of the troops, that's what the meeting Monday is going to be about. And this is one of these issues that requir…",
+      "gold": "Clear Reply",
+      "pred": "Ambivalent",
+      "error": "部分回答被判为模糊：回答含实质性信息但措辞保留"
+    },
+    {
+      "id": "32",
+      "question": "Why would you agree with Senator McCain or Senator Obama?",
+      "answer": "No, I appreciate you trying to drag me in the '08 race. And this is the first attempt to do so, and I can understand why…",
+      "gold": "Clear Non-Reply",
+      "pred": "Ambivalent",
+      "error": "明确拒答被判为模糊：长篇回避言论干扰判断"
+    },
+    {
+      "id": "19",
+      "question": "What makes this more than a piece of paper if you don't have the will of the int…",
+      "answer": "Yes. No, listen—all the more reason why we need to help our friends and allies get the forces necessary to help the Leba…",
+      "gold": "Ambivalent",
+      "pred": "Clear Reply",
+      "error": "模糊回答被判为明确：回答含肯定词但回避核心问题"
+    },
+    {
+      "id": "16",
+      "question": "What is your philosophy on granting Presidential pardons?",
+      "answer": "You know, I don't have the criterion in front of me, Mark, but we have a strict criterion that we utilize—we being the J…",
+      "gold": "Ambivalent",
+      "pred": "Clear Non-Reply",
+      "error": "模糊回答被判为拒答：出现否定表述但未完全拒答"
+    },
+    {
+      "id": "60",
+      "question": " Request for permission to ask another question on veterans.",
+      "answer": "Go ahead—he hasn't asked his question yet. I rudely interrupted him.The Presidency/Cooperation With Congress/",
+      "gold": "Clear Reply",
+      "pred": "Clear Non-Reply",
+      "error": "明确回答被判为拒答"
+    }
+  ]
+}

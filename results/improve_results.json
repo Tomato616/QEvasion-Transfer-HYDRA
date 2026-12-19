@@ -1,0 +1,45 @@
+{
+  "accuracy": 0.5,
+  "macro_p": 0.4274,
+  "macro_r": 0.5383,
+  "macro_f1": 0.4379,
+  "vec_dim": 385,
+  "per_class": {
+    "Clear Reply": {
+      "precision": 0.3,
+      "recall": 0.3418,
+      "f1": 0.3195,
+      "support": 79
+    },
+    "Ambivalent": {
+      "precision": 0.7285,
+      "recall": 0.534,
+      "f1": 0.6162,
+      "support": 206
+    },
+    "Clear Non-Reply": {
+      "precision": 0.2537,
+      "recall": 0.7391,
+      "f1": 0.3778,
+      "support": 23
+    }
+  },
+  "confusion": [
+    [
+      27,
+      39,
+      13
+    ],
+    [
+      59,
+      110,
+      37
+    ],
+    [
+      4,
+      2,
+      17
+    ]
+  ],
+  "note": "ST编码 + 回答长度特征 + 反频率类别权重"
+}

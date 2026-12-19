@@ -1,0 +1,133 @@
+{
+  "majority": {
+    "accuracy": 0.6688,
+    "macro_p": 0.2229,
+    "macro_r": 0.3333,
+    "macro_f1": 0.2672,
+    "per_class": {
+      "Clear Reply": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 79
+      },
+      "Ambivalent": {
+        "precision": 0.6688,
+        "recall": 1.0,
+        "f1": 0.8016,
+        "support": 206
+      },
+      "Clear Non-Reply": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 23
+      }
+    },
+    "confusion": [
+      [
+        0,
+        79,
+        0
+      ],
+      [
+        0,
+        206,
+        0
+      ],
+      [
+        0,
+        23,
+        0
+      ]
+    ]
+  },
+  "tfidf_unigram": {
+    "accuracy": 0.6104,
+    "macro_p": 0.4019,
+    "macro_r": 0.3869,
+    "macro_f1": 0.3837,
+    "per_class": {
+      "Clear Reply": {
+        "precision": 0.2927,
+        "recall": 0.1519,
+        "f1": 0.2,
+        "support": 79
+      },
+      "Ambivalent": {
+        "precision": 0.6908,
+        "recall": 0.835,
+        "f1": 0.756,
+        "support": 206
+      },
+      "Clear Non-Reply": {
+        "precision": 0.2222,
+        "recall": 0.1739,
+        "f1": 0.1951,
+        "support": 23
+      }
+    },
+    "confusion": [
+      [
+        12,
+        61,
+        6
+      ],
+      [
+        26,
+        172,
+        8
+      ],
+      [
+        3,
+        16,
+        4
+      ]
+    ],
+    "vec_dim": 11609
+  },
+  "tfidf_uni_bigram": {
+    "accuracy": 0.6494,
+    "macro_p": 0.4633,
+    "macro_r": 0.414,
+    "macro_f1": 0.4073,
+    "per_class": {
+      "Clear Reply": {
+        "precision": 0.4167,
+        "recall": 0.1266,
+        "f1": 0.1942,
+        "support": 79
+      },
+      "Ambivalent": {
+        "precision": 0.6955,
+        "recall": 0.8981,
+        "f1": 0.7839,
+        "support": 206
+      },
+      "Clear Non-Reply": {
+        "precision": 0.2778,
+        "recall": 0.2174,
+        "f1": 0.2439,
+        "support": 23
+      }
+    },
+    "confusion": [
+      [
+        10,
+        63,
+        6
+      ],
+      [
+        14,
+        185,
+        7
+      ],
+      [
+        0,
+        18,
+        5
+      ]
+    ],
+    "vec_dim": 30000
+  }
+}

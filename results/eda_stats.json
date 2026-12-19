@@ -1,0 +1,71 @@
+{
+  "train": {
+    "n": 3448,
+    "missing_q": 0,
+    "missing_a": 0,
+    "missing_clarity": 0,
+    "missing_evasion": 0,
+    "avg_q": 84.5,
+    "avg_a": 1663.3
+  },
+  "test": {
+    "n": 308,
+    "missing_q": 0,
+    "missing_a": 0,
+    "missing_clarity": 0,
+    "missing_evasion": 0,
+    "avg_q": 88.5,
+    "avg_a": 1856.3
+  },
+  "clarity_counts": {
+    "Clear Reply": 1052,
+    "Ambivalent": 2040,
+    "Clear Non-Reply": 356
+  },
+  "evasion_counts": {
+    "Explicit": 1052,
+    "Implicit": 488,
+    "Dodging": 706,
+    "General": 386,
+    "Deflection": 381,
+    "Partial/half-answer": 79,
+    "Declining to answer": 145,
+    "Claims ignorance": 119,
+    "Clarification": 92
+  },
+  "clarity_ratio": {
+    "Clear Reply": 30.5,
+    "Ambivalent": 59.2,
+    "Clear Non-Reply": 10.3
+  },
+  "len_by_clarity": {
+    "Clear Reply": {
+      "n": 1052,
+      "avg_q": 78.4,
+      "avg_a": 1541.6,
+      "median_a": 1094.0
+    },
+    "Ambivalent": {
+      "n": 2040,
+      "avg_q": 89.2,
+      "avg_a": 1881.7,
+      "median_a": 1352.0
+    },
+    "Clear Non-Reply": {
+      "n": 356,
+      "avg_q": 75.6,
+      "avg_a": 771.7,
+      "median_a": 202.5
+    }
+  },
+  "n_president": 4,
+  "n_title": 175,
+  "top_presidents": {
+    "Donald J. Trump": 1325,
+    "Barack Obama": 1010,
+    "George W. Bush": 714,
+    "Joseph R. Biden": 399
+  },
+  "overlap_interview_question": 0,
+  "overlap_qa_pair": 0
+}

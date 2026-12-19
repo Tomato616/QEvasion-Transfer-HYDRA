@@ -1,0 +1,83 @@
+{
+  "results": {
+    "direct_transfer": {
+      "accuracy": 0.4963,
+      "macro_f1": 0.3762,
+      "precision": 0.5,
+      "recall": 0.0571,
+      "f1": 0.1024,
+      "note": "QEvasion三分类模型直接预测QNLI；Clear Reply映射为正面回应，其余为非正面",
+      "pred_dist": {
+        "Ambivalent": 692,
+        "Clear Non-Reply": 62,
+        "Clear Reply": 46
+      }
+    },
+    "target_baseline": {
+      "accuracy": 0.5975,
+      "macro_f1": 0.5955,
+      "precision": 0.6188,
+      "recall": 0.5236,
+      "f1": 0.5672,
+      "note": "QNLI自训练自测试，作为迁移效果上限参照"
+    },
+    "adapted": {
+      "accuracy": 0.5275,
+      "macro_f1": 0.5035,
+      "precision": 0.5218,
+      "recall": 0.7419,
+      "f1": 0.6127,
+      "note": "QEvasion二值标签与QNLI联合训练后，在QNLI测试"
+    }
+  },
+  "config": {
+    "source_dataset": "QEvasion (ailsntua/QEvasion)",
+    "target_dataset": "QNLI (GLUE, nyu-mll/glue)",
+    "unified_schema": [
+      "text_a",
+      "text_b",
+      "label",
+      "group"
+    ],
+    "source_adapter": {
+      "text_a": "question",
+      "text_b": "interview_answer",
+      "label_3class": "clarity_label",
+      "group": "president",
+      "label_to_binary": {
+        "Clear Reply": 1,
+        "Ambivalent": 0,
+        "Clear Non-Reply": 0
+      }
+    },
+    "target_adapter": {
+      "text_a": "question",
+      "text_b": "sentence",
+      "label_original": {
+        "0": "entailment",
+        "1": "not_entailment"
+      },
+      "label_to_binary": {
+        "0": 1,
+        "1": 0
+      },
+      "group": "constant_qnli"
+    },
+    "sample_sizes": {
+      "qe_train": 3448,
+      "qnli_train": 4000,
+      "qnli_test": 800
+    },
+    "reusable_components": [
+      "字段适配器结构",
+      "TF-IDF向量化流程",
+      "LR分类器",
+      "指标计算函数"
+    ],
+    "modified_assumptions": [
+      "标签空间：源为三分类，目标为二分类，需显式标签映射",
+      "文本长度：QNLI句子远短于访谈回答，max_features需重新评估",
+      "类别语义：QEvasion的'正面回应'与QNLI的'entailment'仅近似对应，非严格等价"
+    ]
+  }
+}
